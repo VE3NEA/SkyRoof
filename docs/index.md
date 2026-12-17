@@ -74,4 +74,4 @@ The program can work without an SDR, or even without any radio at all, but many 
 
 - [SoapySDR driver for FlexRadio 6600](https://github.com/ea5wa/FlexSkyBridge) TNX EA5WA
 
-- [IC-9700 CAT Test](https://github.com/MaxMalaroda/IC9700cattest) TNX Max IV3ZXF
+- [IC-9700 CAT Client](https://github.com/MaxMalaroda/Sky9700Cat) TNX Max IV3ZXF
