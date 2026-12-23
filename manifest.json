@@ -1302,16 +1302,6 @@
       "version": ""
     },
     {
-      "type": "Conceptual",
-      "source_relative_path": "satyaml_import_plan.md",
-      "output": {
-        ".html": {
-          "relative_path": "satyaml_import_plan.html"
-        }
-      },
-      "version": ""
-    },
-    {
       "type": "Toc",
       "source_relative_path": "toc.yml",
       "output": {
